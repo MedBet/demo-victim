@@ -5,6 +5,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: MedBet/demo-action@v1
+      - uses: MedBet/demo-action@d97c001337f432e0d7db6fc8d57307d4086fd4ef
         env:
           DEMO_SECRET: ${{ secrets.DEMO_SECRET }}
